@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#120A10">
+<!--OG-->
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@500;700&family=Noto+Sans+Kannada:wght@400;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="i-ticket" viewBox="0 0 24 24"><path d="M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5L21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9" cy="10" r="1.6" fill="currentColor"/><path d="M5 17l5-5 4 4 2-2 3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<header class="bar"><div class="wrap">
+  <a class="brand" href="/" aria-label="Kudla Events, home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#4A0E1B"/><rect x=".75" y=".75" width="30.5" height="30.5" rx="7.4" fill="none" stroke="#E9B44C" stroke-opacity=".7" stroke-width="1.2"/><path d="M7 27V15C7 9 11 5.5 16 3C21 5.5 25 9 25 15V27" fill="none" stroke="#E9B44C" stroke-width="1.8"/><path d="M16 24.5C12.6 22.4 12.2 19 16 13.8C19.8 19 19.4 22.4 16 24.5Z" fill="#F4A62A"/><path d="M16 22.6C14.7 21.6 14.6 20 16 17.6C17.4 20 17.3 21.6 16 22.6Z" fill="#FFE08A"/><path d="M10 27H22" stroke="#E9B44C" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <span>Kudla Events</span>
+  </a>
+  <a class="btn btn-primary" href="/post"><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg>Post an event</a>
+</div></header>
+
+<main>
+  <section id="view-home" aria-label="Upcoming events">
+    <div class="hero">
+      <div class="garland" aria-hidden="true"></div>
+      <svg class="halo" viewBox="0 0 420 420" aria-hidden="true" focusable="false"><defs><radialGradient id="hg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFD36B" stop-opacity=".6"/><stop offset=".55" stop-color="#F4A62A" stop-opacity=".2"/><stop offset="1" stop-color="#C21F32" stop-opacity="0"/></radialGradient><path id="pb" d="M0 -122C21 -140 21 -170 0 -192C-21 -170 -21 -140 0 -122Z" fill="#C21F32" fill-opacity=".42" stroke="#E9B44C" stroke-width="1.5"/><path id="ps" d="M0 -122C11 -134 11 -150 0 -163C-11 -150 -11 -134 0 -122Z" fill="#E9B44C" fill-opacity=".3" stroke="#E9B44C" stroke-width="1"/></defs><g transform="translate(210 210)"><circle r="206" fill="none" stroke="#E9B44C" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 8" opacity=".8"/><circle r="199" fill="none" stroke="#E9B44C" stroke-width="1.5"/><circle r="150" fill="url(#hg)"/><use href="#pb" transform="rotate(0)"/><use href="#pb" transform="rotate(15)"/><use href="#pb" transform="rotate(30)"/><use href="#pb" transform="rotate(45)"/><use href="#pb" transform="rotate(60)"/><use href="#pb" transform="rotate(75)"/><use href="#pb" transform="rotate(90)"/><use href="#pb" transform="rotate(105)"/><use href="#pb" transform="rotate(120)"/><use href="#pb" transform="rotate(135)"/><use href="#pb" transform="rotate(150)"/><use href="#pb" transform="rotate(165)"/><use href="#pb" transform="rotate(180)"/><use href="#pb" transform="rotate(195)"/><use href="#pb" transform="rotate(210)"/><use href="#pb" transform="rotate(225)"/><use href="#pb" transform="rotate(240)"/><use href="#pb" transform="rotate(255)"/><use href="#pb" transform="rotate(270)"/><use href="#pb" transform="rotate(285)"/><use href="#pb" transform="rotate(300)"/><use href="#pb" transform="rotate(315)"/><use href="#pb" transform="rotate(330)"/><use href="#pb" transform="rotate(345)"/><use href="#ps" transform="rotate(7.5)"/><use href="#ps" transform="rotate(22.5)"/><use href="#ps" transform="rotate(37.5)"/><use href="#ps" transform="rotate(52.5)"/><use href="#ps" transform="rotate(67.5)"/><use href="#ps" transform="rotate(82.5)"/><use href="#ps" transform="rotate(97.5)"/><use href="#ps" transform="rotate(112.5)"/><use href="#ps" transform="rotate(127.5)"/><use href="#ps" transform="rotate(142.5)"/><use href="#ps" transform="rotate(157.5)"/><use href="#ps" transform="rotate(172.5)"/><use href="#ps" transform="rotate(187.5)"/><use href="#ps" transform="rotate(202.5)"/><use href="#ps" transform="rotate(217.5)"/><use href="#ps" transform="rotate(232.5)"/><use href="#ps" transform="rotate(247.5)"/><use href="#ps" transform="rotate(262.5)"/><use href="#ps" transform="rotate(277.5)"/><use href="#ps" transform="rotate(292.5)"/><use href="#ps" transform="rotate(307.5)"/><use href="#ps" transform="rotate(322.5)"/><use href="#ps" transform="rotate(337.5)"/><use href="#ps" transform="rotate(352.5)"/><circle r="122" fill="none" stroke="#E9B44C" stroke-width="2"/><circle r="112" fill="none" stroke="#E9B44C" stroke-width=".8" opacity=".6"/><path d="M0 -40C9 -56 9 -80 0 -100C-9 -80 -9 -56 0 -40Z" fill="#F4A62A" fill-opacity=".22" stroke="#E9B44C" stroke-width=".9" transform="rotate(0)"/><path d="M0 -40C9 -56 9 -80 0 -100C-9 -80 -9 -56 0 -40Z" fill="#F4A62A" fill-opacity=".22" stroke="#E9B44C" stroke-width=".9" transform="rotate(30)"/><path d="M0 -40C9 -56 9 -80 0 -100C-9 -80 -9 -56 0 -40Z" fill="#F4A62A" fill-opacity=".22" stroke="#E9B44C" stroke-width=".9" transform="rotate(60)"/><path d="M0 -40C9 -56 9 -80 0 -100C-9 -80 -9 -56 0 -40Z" fill="#F4A62A" fill-opacity=".22" stroke="#E9B44C" stroke-width=".9" transform="rotate(90)"/><path d="M0 -40C9 -56 9 -80 0 -100C-9 -80 -9 -56 0 -40Z" fill="#F4A62A" fill-opacity=".22" stroke="#E9B44C" stroke-width=".9" transform="rotate(120)"/><path d="M0 -40C9 -56 9 -80 0 -100C-9 -80 -9 -56 0 -40Z" fill="#F4A62A" fill-opacity=".22" stroke="#E9B44C" stroke-width=".9" transform="rotate(150)"/><path d="M0 -40C9 -56 9 -80 0 -100C-9 -80 -9 -56 0 -40Z" fill="#F4A62A" fill-opacity=".22" stroke="#E9B44C" stroke-width=".9" transform="rotate(180)"/><path d="M0 -40C9 -56 9 -80 0 -100C-9 -80 -9 -56 0 -40Z" fill="#F4A62A" fill-opacity=".22" stroke="#E9B44C" stroke-width=".9" transform="rotate(210)"/><path d="M0 -40C9 -56 9 -80 0 -100C-9 -80 -9 -56 0 -40Z" fill="#F4A62A" fill-opacity=".22" stroke="#E9B44C" stroke-width=".9" transform="rotate(240)"/><path d="M0 -40C9 -56 9 -80 0 -100C-9 -80 -9 -56 0 -40Z" fill="#F4A62A" fill-opacity=".22" stroke="#E9B44C" stroke-width=".9" transform="rotate(270)"/><path d="M0 -40C9 -56 9 -80 0 -100C-9 -80 -9 -56 0 -40Z" fill="#F4A62A" fill-opacity=".22" stroke="#E9B44C" stroke-width=".9" transform="rotate(300)"/><path d="M0 -40C9 -56 9 -80 0 -100C-9 -80 -9 -56 0 -40Z" fill="#F4A62A" fill-opacity=".22" stroke="#E9B44C" stroke-width=".9" transform="rotate(330)"/><circle r="38" fill="#FFD36B" fill-opacity=".35"/><circle r="38" fill="none" stroke="#E9B44C" stroke-width="1.2"/></g></svg>
+      <div class="wrap hero-in">
+      <p class="eyebrow">Mangaluru · Mangalore <span class="kn">ಮಂಗಳೂರು ಕಾರ್ಯಕ್ರಮಗಳು</span></p>
+      <h1>What's on in <span class="gold">Mangaluru</span>, with the time and the place.</h1>
+      <p class="lede">Yakshagana, Kola, Nema, temple jatres, Kambala and public programmes, posted by the people who organise them.</p>
+      <div class="panel">
+        <div class="search">
+          <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
+          <input id="q" type="search" placeholder="Search events or places" autocomplete="off" aria-label="Search events">
+        </div>
+        <div class="group">
+          <span class="glabel">When</span>
+          <div class="chips wrapchips" id="when-chips" role="group" aria-label="Filter by date"></div>
+        </div>
+        <div class="group">
+          <span class="glabel">Type</span>
+          <div class="chips scroll" id="cat-chips" role="group" aria-label="Filter by type"></div>
+        </div>
+        <div class="group">
+          <span class="glabel">Near you</span>
+          <div class="nearrow">
+            <button type="button" class="chip" id="gps-btn" data-action="use-gps" aria-pressed="false">Use my location</button>
+            <label class="vh" for="near-sel">Or choose your area</label>
+            <select id="near-sel"></select>
+            <button type="button" class="chip" id="near-sort" data-action="toggle-near-sort" aria-pressed="true" hidden>Nearest first</button>
+          </div>
+          <p class="hint" id="near-hint"></p>
+        </div>
+      </div>
+      <div class="diyas" aria-hidden="true"><svg class="diya" viewBox="0 0 28 34" focusable="false"><path class="flame" d="M14 1.5C9.4 8 8.8 12.8 11 15.8C11.9 17 16.1 17 17 15.8C19.2 12.8 18.6 8 14 1.5Z" fill="#F4A62A"/><path class="flame" d="M14 8C12.2 10.8 12.1 13 14 15.3C15.9 13 15.8 10.8 14 8Z" fill="#FFE08A"/><path d="M3 18H25C25 25.2 20.5 29.8 14 29.8C7.5 29.8 3 25.2 3 18Z" fill="#B5842A"/><path d="M3 18H25" stroke="#E9B44C" stroke-width="1.7"/><path d="M9 32.2H19" stroke="#E9B44C" stroke-width="1.7" stroke-linecap="round"/></svg><svg class="diya" viewBox="0 0 28 34" focusable="false"><path class="flame" d="M14 1.5C9.4 8 8.8 12.8 11 15.8C11.9 17 16.1 17 17 15.8C19.2 12.8 18.6 8 14 1.5Z" fill="#F4A62A"/><path class="flame" d="M14 8C12.2 10.8 12.1 13 14 15.3C15.9 13 15.8 10.8 14 8Z" fill="#FFE08A"/><path d="M3 18H25C25 25.2 20.5 29.8 14 29.8C7.5 29.8 3 25.2 3 18Z" fill="#B5842A"/><path d="M3 18H25" stroke="#E9B44C" stroke-width="1.7"/><path d="M9 32.2H19" stroke="#E9B44C" stroke-width="1.7" stroke-linecap="round"/></svg><svg class="diya" viewBox="0 0 28 34" focusable="false"><path class="flame" d="M14 1.5C9.4 8 8.8 12.8 11 15.8C11.9 17 16.1 17 17 15.8C19.2 12.8 18.6 8 14 1.5Z" fill="#F4A62A"/><path class="flame" d="M14 8C12.2 10.8 12.1 13 14 15.3C15.9 13 15.8 10.8 14 8Z" fill="#FFE08A"/><path d="M3 18H25C25 25.2 20.5 29.8 14 29.8C7.5 29.8 3 25.2 3 18Z" fill="#B5842A"/><path d="M3 18H25" stroke="#E9B44C" stroke-width="1.7"/><path d="M9 32.2H19" stroke="#E9B44C" stroke-width="1.7" stroke-linecap="round"/></svg><svg class="diya" viewBox="0 0 28 34" focusable="false"><path class="flame" d="M14 1.5C9.4 8 8.8 12.8 11 15.8C11.9 17 16.1 17 17 15.8C19.2 12.8 18.6 8 14 1.5Z" fill="#F4A62A"/><path class="flame" d="M14 8C12.2 10.8 12.1 13 14 15.3C15.9 13 15.8 10.8 14 8Z" fill="#FFE08A"/><path d="M3 18H25C25 25.2 20.5 29.8 14 29.8C7.5 29.8 3 25.2 3 18Z" fill="#B5842A"/><path d="M3 18H25" stroke="#E9B44C" stroke-width="1.7"/><path d="M9 32.2H19" stroke="#E9B44C" stroke-width="1.7" stroke-linecap="round"/></svg><svg class="diya" viewBox="0 0 28 34" focusable="false"><path class="flame" d="M14 1.5C9.4 8 8.8 12.8 11 15.8C11.9 17 16.1 17 17 15.8C19.2 12.8 18.6 8 14 1.5Z" fill="#F4A62A"/><path class="flame" d="M14 8C12.2 10.8 12.1 13 14 15.3C15.9 13 15.8 10.8 14 8Z" fill="#FFE08A"/><path d="M3 18H25C25 25.2 20.5 29.8 14 29.8C7.5 29.8 3 25.2 3 18Z" fill="#B5842A"/><path d="M3 18H25" stroke="#E9B44C" stroke-width="1.7"/><path d="M9 32.2H19" stroke="#E9B44C" stroke-width="1.7" stroke-linecap="round"/></svg><svg class="diya" viewBox="0 0 28 34" focusable="false"><path class="flame" d="M14 1.5C9.4 8 8.8 12.8 11 15.8C11.9 17 16.1 17 17 15.8C19.2 12.8 18.6 8 14 1.5Z" fill="#F4A62A"/><path class="flame" d="M14 8C12.2 10.8 12.1 13 14 15.3C15.9 13 15.8 10.8 14 8Z" fill="#FFE08A"/><path d="M3 18H25C25 25.2 20.5 29.8 14 29.8C7.5 29.8 3 25.2 3 18Z" fill="#B5842A"/><path d="M3 18H25" stroke="#E9B44C" stroke-width="1.7"/><path d="M9 32.2H19" stroke="#E9B44C" stroke-width="1.7" stroke-linecap="round"/></svg><svg class="diya" viewBox="0 0 28 34" focusable="false"><path class="flame" d="M14 1.5C9.4 8 8.8 12.8 11 15.8C11.9 17 16.1 17 17 15.8C19.2 12.8 18.6 8 14 1.5Z" fill="#F4A62A"/><path class="flame" d="M14 8C12.2 10.8 12.1 13 14 15.3C15.9 13 15.8 10.8 14 8Z" fill="#FFE08A"/><path d="M3 18H25C25 25.2 20.5 29.8 14 29.8C7.5 29.8 3 25.2 3 18Z" fill="#B5842A"/><path d="M3 18H25" stroke="#E9B44C" stroke-width="1.7"/><path d="M9 32.2H19" stroke="#E9B44C" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+    </div></div>
+    <div class="wrap">
+      <div id="notice"></div>
+      <div class="listhead"><h2>Upcoming events</h2><p id="count" aria-live="polite"></p></div>
+      <div id="results" class="grid"></div>
+      <section class="organise" aria-label="For organisers">
+        <h2>Organising something? Let Mangaluru know.</h2>
+        <div class="steps">
+          <div class="step"><span class="n">1</span><b>Photograph your notice</b><p>Take a picture of your poster or banner. We read the date, time and venue and fill the form for you.</p></div>
+          <div class="step"><span class="n">2</span><b>Check and publish</b><p>Correct anything we missed, then publish. It appears on this page straight away.</p></div>
+          <div class="step"><span class="n">3</span><b>Share one message</b><p>We write a WhatsApp invite with the time, place and a link. Send it to your groups and neighbours.</p></div>
+        </div>
+        <a class="btn btn-accent" href="/post">Post an event</a>
+      </section>
+    </div>
+  </section>
+
+  <section id="view-event" hidden>
+    <div class="wrap narrow">
+      <a class="back" href="/"><svg class="ico" aria-hidden="true"><use href="#i-back"/></svg>All events</a>
+      <div id="event-root"></div>
+    </div>
+  </section>
+
+  <section id="view-post" hidden>
+    <div class="wrap narrow">
+      <a class="back" href="/"><svg class="ico" aria-hidden="true"><use href="#i-back"/></svg>All events</a>
+      <div class="formhead">
+        <h1 id="post-h">Post an event</h1>
+        <p class="lede" id="post-lede" style="margin:0">Any public event in and around Mangaluru is welcome: a Yakshagana show, a Kola or Nema, a temple festival, a talk, a match.</p>
+      </div>
+
+      <section id="login-card" class="login" hidden aria-labelledby="login-h">
+        <div>
+          <h2 id="login-h">Log in with your mobile number</h2>
+          <p class="sub" id="login-sub">We send a 6 digit code by SMS so that only you can edit your events. No password needed.</p>
+        </div>
+        <form id="login-phone-form" novalidate>
+          <div class="field"><label for="l-phone">Mobile number</label>
+            <input id="l-phone" type="tel" inputmode="numeric" maxlength="16" placeholder="98450 12345" autocomplete="tel-national">
+          </div>
+          <p class="err" id="l-err-phone" role="alert"></p>
+          <div class="actions" style="margin-top:12px"><button class="btn btn-primary" type="submit" id="l-send">Send code</button></div>
+        </form>
+        <form id="login-code-form" novalidate hidden>
+          <div class="field"><label for="l-code">6 digit code sent to <span id="l-shown"></span></label>
+            <input id="l-code" class="otp-input" type="text" inputmode="numeric" maxlength="6" placeholder="······" autocomplete="one-time-code">
+          </div>
+          <p class="err" id="l-err-code" role="alert"></p>
+          <div class="callout" id="l-dev" hidden style="margin-top:12px"></div>
+          <div class="actions" style="margin-top:12px">
+            <button class="btn btn-primary" type="submit" id="l-verify">Log in</button>
+            <button class="link-btn" type="button" data-action="otp-resend" id="l-resend">Send a new code</button>
+            <button class="link-btn" type="button" data-action="otp-change">Change number</button>
+          </div>
+        </form>
+      </section>
+
+      <div id="acct" class="acct" hidden>
+        <span>Logged in as <b id="acct-phone"></b></span>
+        <button class="link-btn" type="button" data-action="logout">Log out</button>
+      </div>
+
+      <section id="scan-card" class="scan" hidden aria-labelledby="scan-h">
+        <div class="scan-top">
+          <h2 id="scan-h">Start with a photo</h2>
+          <p>Take a picture of your notice, poster or banner. We read the date, time, venue and other details and fill the form. Anything we miss, you add yourself.</p>
+        </div>
+        <div class="actions">
+          <label class="btn btn-primary"><input class="vh" id="scan-cam" type="file" accept="image/jpeg,image/png,image/webp" capture="environment"><svg class="ico" aria-hidden="true"><use href="#i-camera"/></svg>Take a photo</label>
+          <label class="btn btn-ghost"><input class="vh" id="scan-pick" type="file" accept="image/jpeg,image/png,image/webp"><svg class="ico" aria-hidden="true"><use href="#i-image"/></svg>Choose from gallery</label>
+        </div>
+        <div id="scan-status" class="scan-status" hidden aria-live="polite"></div>
+        <div id="scan-result" class="scan-result" aria-live="polite"></div>
+        <p class="hint">The photo is sent to an AI service (Claude) to read the text. It is not stored on this site.</p>
+      </section>
+
+      <form id="post-form" novalidate hidden>
+        <fieldset class="fs">
+          <legend>The event</legend>
+          <div class="field"><label for="f-title">Event name</label>
+            <input id="f-title" type="text" maxlength="90" placeholder="Yakshagana: Devi Mahatme" autocomplete="off">
+            <p class="err" id="err-title" role="alert"></p></div>
+          <div class="field"><label for="f-cat">Type</label>
+            <select id="f-cat"></select></div>
+        </fieldset>
+
+        <fieldset class="fs">
+          <legend>When</legend>
+          <div class="fgrid">
+            <div class="field"><label for="f-date">Date</label>
+              <input id="f-date" type="date"><p class="err" id="err-date" role="alert"></p></div>
+            <div class="field"><label for="f-start">Starts at</label>
+              <input id="f-start" type="time"><p class="err" id="err-start" role="alert"></p></div>
+            <div class="field"><label for="f-end">Ends at (optional)</label>
+              <input id="f-end" type="time"><p class="err" id="err-end" role="alert"></p>
+              <p class="hint">An end time earlier than the start is shown as ending the next morning, which suits an overnight Yakshagana or Nema.</p></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fs">
+          <legend>Where</legend>
+          <div class="fgrid">
+            <div class="field"><label for="f-venue">Venue</label>
+              <input id="f-venue" type="text" maxlength="90" placeholder="Town Hall" autocomplete="off"><p class="err" id="err-venue" role="alert"></p></div>
+            <div class="field"><label for="f-area">Area</label>
+              <input id="f-area" type="text" maxlength="60" list="areas" placeholder="Hampankatta" autocomplete="off"><p class="err" id="err-area" role="alert"></p>
+              <p class="hint">Choose from the suggestions so people nearby can see how far your event is.</p>
+              <datalist id="areas"></datalist></div>
+          </div>
+          <div class="field"><label for="f-landmark">How to reach (optional)</label>
+            <input id="f-landmark" type="text" maxlength="140" placeholder="Opposite the bus stand, parking behind the hall" autocomplete="off"></div>
+        </fieldset>
+
+        <fieldset class="fs">
+          <legend>Who can come</legend>
+          <div class="field"><span class="lab" id="entry-lab">Entry</span>
+            <div class="radios" role="radiogroup" aria-labelledby="entry-lab">
+              <label class="pillcheck"><input type="radio" name="entry" id="f-free" value="free" checked> Free entry</label>
+              <label class="pillcheck"><input type="radio" name="entry" id="f-paid" value="paid"> Tickets or donation</label>
+            </div></div>
+          <div class="field" id="price-field" hidden><label for="f-price">Price</label>
+            <input id="f-price" type="text" maxlength="40" placeholder="₹150 onwards" autocomplete="off"><p class="err" id="err-price" role="alert"></p></div>
+          <div class="field"><span class="lab" id="lang-lab">Language of the programme</span>
+            <div class="radios" id="langs" role="group" aria-labelledby="lang-lab"></div></div>
+        </fieldset>
+
+        <fieldset class="fs">
+          <legend>About</legend>
+          <div class="field"><label for="f-desc">Details (optional)</label>
+            <textarea id="f-desc" maxlength="700" placeholder="Which prasanga, who performs, when the main ritual begins, parking, seating, anything visitors should know."></textarea>
+            <p class="err" id="err-desc" role="alert"></p></div>
+        </fieldset>
+
+        <fieldset class="fs">
+          <legend>Organiser</legend>
+          <div class="fgrid">
+            <div class="field"><label for="f-org">Organiser or group</label>
+              <input id="f-org" type="text" maxlength="60" placeholder="Name of the mandali, temple committee or club" autocomplete="organization"><p class="err" id="err-org" role="alert"></p></div>
+            <div class="field"><label for="f-phone">Contact number (optional)</label>
+              <input id="f-phone" type="tel" inputmode="numeric" maxlength="16" placeholder="98450 12345" autocomplete="off"><p class="err" id="err-phone" role="alert"></p>
+              <p class="hint">Shown publicly on the event page so visitors can ask questions. Leave it blank to keep it private.</p></div>
+          </div>
+        </fieldset>
+
+        <div class="actions">
+          <button class="btn btn-primary" type="submit" id="post-submit">Publish event</button>
+          <a class="btn btn-ghost" href="/">Cancel</a>
+        </div>
+        <p class="hint">Your event appears on the home page straight away. You can edit or remove it later from its own page.</p>
+      </form>
+
+      <div id="post-done" class="share" hidden>
+        <div class="formhead" style="margin:0">
+          <h2 style="font-size:1.6rem;font-weight:800">Your event is live</h2>
+          <p class="lede" style="margin:0">People can find it on the home page now. Send the message below to your groups so they hear about it today. You can edit the words first.</p>
+        </div>
+        <div class="field"><label for="share-text">Invite message</label>
+          <textarea id="share-text"></textarea></div>
+        <div class="actions">
+          <a class="btn btn-primary" id="share-wa" target="_blank" rel="noopener noreferrer" href="/post">Share on WhatsApp</a>
+          <button class="btn btn-ghost" type="button" data-action="copy-post">Copy message</button>
+          <a class="btn btn-ghost" id="view-listing" href="/">View listing</a>
+          <button class="btn btn-ghost" type="button" data-action="post-another">Post another</button>
+        </div>
+        <p class="hint">Tip: put the message in your temple, mandali, college and neighbourhood groups. Anyone who opens the link sees the full details, directions and a calendar reminder.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p>Listings are posted by organisers. Confirm timings with them before you travel.</p>
+  <p>Kola, Nema and temple events are sacred occasions. Follow the organisers' guidance on dress, seating and photography.</p>
+</div></footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

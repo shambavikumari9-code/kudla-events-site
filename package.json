@@ -1,0 +1,14 @@
+{
+  "name": "kudla-events",
+  "version": "1.0.0",
+  "description": "Mangaluru events board: find, post and share Yakshagana, Kola, Nema, temple and public events.",
+  "private": true,
+  "license": "UNLICENSED",
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "test": "node test/smoke.js"
+  }
+}
